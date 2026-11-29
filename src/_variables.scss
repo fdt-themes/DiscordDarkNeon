@@ -1,20 +1,34 @@
 :root,
 .visual-refresh,
 .visual-refresh.theme-dark {
-  --highlight: rgb(var(--rgb-highlight));
   --rgb-background: 0, 0, 0;
-  --background: rgb(var(--rgb-background));
   --rgb-text: 197, 200, 198;
-  --text: rgb(var(--rgb-text));
   --rgb-close-button: 212, 18, 39;
-  --close-button: rgb(var(--rgb-close-button));
   --rgb-online-color: 57, 255, 20;
-  --online-color: rgb(var(--rgb-online-color));
   --rgb-afk-color: 255, 255, 51;
-  --afk-color: rgb(var(--rgb-afk-color));
   --rgb-dnd-color: 255, 0, 0;
-  --dnd-color: rgb(var(--rgb-dnd-color));
   --rgb-streaming-color: 188, 19, 254;
+  --transition-time: .3s;
+  --background-image: unset;
+  --background-position: center;
+  --background-size: cover;
+  --background-blur: 5px;
+  --background-brightness: 100%;
+}
+
+:root,
+.visual-refresh,
+.visual-refresh.theme-dark,
+.theme-dark.theme-dark,
+.theme-midnight.theme-midnight,
+.theme-darker.theme-darker {
+  --highlight: rgb(var(--rgb-highlight));
+  --background: rgb(var(--rgb-background));
+  --text: rgb(var(--rgb-text));
+  --close-button: rgb(var(--rgb-close-button));
+  --online-color: rgb(var(--rgb-online-color));
+  --afk-color: rgb(var(--rgb-afk-color));
+  --dnd-color: rgb(var(--rgb-dnd-color));
   --streaming-color: rgb(var(--rgb-streaming-color));
 
   --scrollbar-thin-thumb: var(--highlight);
@@ -24,15 +38,35 @@
   --scrollbar-auto-track: transparent;
   --scrollbar-auto-scrollbar-color-track: transparent;
 
-  --transition-time: .3s;
-
-  --background-image: unset;
-  --background-position: center;
-  --background-size: cover;
-  --background-blur: 5px;
-  --background-brightness: 100%;
-
   /* --== Modifying some default variables ==-- */
+
+  /* --== FDT: current Discord variable names (2025+ UI) ==-- */
+  --app-frame-background: var(--background);
+  --background-base-lower: var(--background);
+  --background-surface-higher: var(--background);
+  --background-surface-highest: var(--background);
+  --bg-surface-raised: var(--background);
+  --chat-background-default: var(--background);
+  --channel-background-default: var(--background);
+  --panel-bg: var(--background);
+  --home-background: var(--background);
+  --card-background-default: var(--background);
+  --embed-background: var(--background);
+  --input-background-default: var(--background);
+
+  --text-default: var(--text);
+  --text-strong: var(--highlight);
+  --text-subtle: var(--text);
+  --channel-icon: var(--text);
+  --icon-default: var(--text);
+  --icon-muted: var(--text);
+  --icon-strong: var(--highlight);
+  --interactive-text-default: var(--text);
+  --interactive-text-hover: var(--highlight);
+  --interactive-text-active: var(--highlight);
+  --interactive-icon-default: var(--text);
+  --interactive-icon-hover: var(--highlight);
+  --interactive-icon-active: var(--highlight);
 
   /* --== BACKGROUND ==-- */
   --background-primary: var(--background);
@@ -112,10 +146,10 @@
 
   /* --== BUTTONS ==-- */
   $buttons: ("danger": "rgb-close-button",
-            "positive": "rgb-online-color",
-            "primary": "rgb-highlight",
-            "secondary": "rgb-highlight",
-            "brand": "rgb-highlight");
+          "positive": "rgb-online-color",
+          "primary": "rgb-highlight",
+          "secondary": "rgb-highlight",
+          "brand": "rgb-highlight");
   @each $name, $color in $buttons {
     --button-#{$name}-background-disabled: rgba(var(--#{$color}), 20%);
     --button-#{$name}-background: rgba(var(--#{$color}), 20%);
