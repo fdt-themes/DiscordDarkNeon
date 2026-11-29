@@ -1,20 +1,20 @@
 /**
  * @name Dark Neon
  * @author Bates
- * @version 3.0.0
- * @source https://gitlab.com/B4T3S/bates-discord-theme
- * @website https://B4T3S.gitlab.io/bates-discord-theme/
+ * @version 3.1.0
+ * @source https://github.com/fdt-themes/DiscordDarkNeon
+ * @website https://fdt-themes.github.io/DiscordDarkNeon
  * @donate https://www.paypal.com/paypalme/floriancegledi
  * @patreon https://patreon.com/bates
  * @description A dark theme with bright neon-y colors, now with more options!
  * @authorId 137259132305539072
- * @invite 6qd3SkP6Ch
+ * @invite nHPjQ8TTX3
 */
 
-@import url('https://B4T3S.github.io/DiscordDarkNeon/mainRewrite.css');
+@import url('https://fdt-themes.github.io/DiscordDarkNeon/mainRewrite.css');
 /* ^ This is the main Import ^ DO NOT TOUCH. Without this, the theme won't load!!! */
 
-@import url('https://B4T3S.github.io/DiscordDarkNeon/css/hideUsers.css');
+@import url('https://fdt-themes.github.io/DiscordDarkNeon/css/hideUsers.css');
 /* This import adds the collapsible user-list. Remove it/comment it out to disable that feature */
 
 /* CUSTOMIZE COLORS IN HERE! */
