@@ -10,14 +10,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/CommandCrafterHD/DiscordDarkNeon/"
+    "url": "https://github.com/fdt-themes/DiscordDarkNeon/"
   },
   "author": "Bates#7075",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/CommandCrafterHD/DiscordDarkNeon.git"
+    "url": "https://github.com/fdt-themes/DiscordDarkNeon.git"
   },
-  "homepage": "https://github.com/CommandCrafterHD/DiscordDarkNeon#readme",
+  "homepage": "https://github.com/fdt-themes/DiscordDarkNeon#readme",
   "dependencies": {
     "sass": "^1.51.0",
     "watch": "^1.0.2"

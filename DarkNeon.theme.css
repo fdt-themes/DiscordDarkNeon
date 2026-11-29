@@ -11,6 +11,16 @@
  * @invite nHPjQ8TTX3
 */
 
+/*
+ * FDT:
+ * 2026-11-29 - moved under fdt-themes
+ *              updated class names for the current Discord UI
+ *
+ * Maintained by FDT - https://github.com/fdt-themes/DiscordDarkNeon
+ * Original theme by Bates (B4T3S/DiscordDarkNeon), adopted with his permission.
+ */
+
+
 @import url('https://fdt-themes.github.io/DiscordDarkNeon/mainRewrite.css');
 /* ^ This is the main Import ^ DO NOT TOUCH. Without this, the theme won't load!!! */
 
