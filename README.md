@@ -1,5 +1,5 @@
 > **Maintained by [FDT – Fixed Discord Themes](https://github.com/fdt-themes)**, with permission from the original author Bates.
-> Original repo: [B4T3S/Fallout4TerminalTheme](https://github.com/B4T3S/Fallout4TerminalTheme)
+> Original repo: [B4T3S/DiscordDarkNeon](https://github.com/B4T3S/DiscordDarkNeon)
 
 <div align="center">
   <a href="https://www.paypal.com/paypalme/floriancegledi" target="_blank"><img src="https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white"></img></a>
@@ -36,7 +36,6 @@ If you need help finding the right value(s), head on over to [the theme's websit
 
 Head over to the <a href="https://discord.gg/nHPjQ8TTX3" target="_blank">FDT support server</a>, we'll help you there! :)
 
-<h2>Want to support me?</h2>
 <h2>Want to support Bates?</h2>
 Bates made this theme. If you want to support him, you can do so on <a href="https://www.patreon.com/bates" target="_blank">Patreon</a>, <a href="https://www.paypal.com/paypalme/floriancegledi" target="_blank">Paypal</a> or <a href="https://ko-fi.com/b4t3s">Ko-Fi</a>!
 
